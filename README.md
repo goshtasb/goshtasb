@@ -12,7 +12,7 @@
 
 ## What I'm doing now
 
-- Building open-source AI tools
+- Building stuff
 - Writing at [ashkan.us](https://ashkan.us)
 
 ## Connect
